@@ -8,5 +8,7 @@ window.FIRECHAT_CONFIG = {
     messagingSenderId: "332930002045",
     appId: "1:332930002045:web:8ec72b806aa34419cb1514"
   },
-  notifyUrl: "https://firechat-notify.firethrower323.workers.dev"
+  notifyUrl: "https://firechat-notify.firethrower323.workers.dev",
+  // Firebase console -> Project settings -> Cloud Messaging -> Web Push certificates -> Key pair
+  vapidKey: "BMH3TdDFv7OrFThoSQhCF6FGKGxdoqfSgXT5uJrH9tlzmH0pfl2S8ywdYoC7wPJgFLtsMLhPl3rXWsM4dIeEKCw"
 };
